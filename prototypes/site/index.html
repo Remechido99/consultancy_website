@@ -258,7 +258,7 @@ p{margin:0}
 .principles span{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;border:1px solid var(--line-2);font-size:14px;font-weight:500}
 .principles svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 
-.demo{position:sticky;top:calc(var(--nav) + 32px);border-radius:24px;background:var(--surface);border:1px solid var(--line);padding:20px;display:grid;gap:14px}
+.demo{position:sticky;top:calc(var(--nav) + 32px);border-radius:24px;background:var(--surface);border:1px solid var(--line);padding:20px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
 .demo-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .demo-top .eyebrow{font-size:11px}
 .tag{font:500 11px/1 var(--font-mono);padding:6px 9px;border-radius:6px;border:1px solid var(--line-2);color:var(--dim)}
@@ -283,8 +283,8 @@ p{margin:0}
 
 
 /* demo: da fatura à folha de obra */
-.views{display:grid}
-.view{grid-area:1/1;display:grid;gap:14px;align-content:start;transition:opacity .6s ease,transform .6s ease}
+.views{display:grid;grid-template-columns:minmax(0,1fr)}
+.view{grid-area:1/1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-content:start;transition:opacity .6s ease,transform .6s ease}
 .v-fin{opacity:0;transform:translateY(18px);pointer-events:none}
 .demo.fin .v-inv{opacity:0;transform:translateY(-18px);pointer-events:none}
 .demo.fin .v-fin{opacity:1;transform:none}
@@ -307,7 +307,7 @@ p{margin:0}
 .live{display:inline-flex;align-items:center;gap:7px;font:500 11px/1 var(--font-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
 .live i{width:7px;height:7px;border-radius:50%;background:var(--text);animation:pulse 1.6s ease-in-out infinite}
 @keyframes pulse{50%{opacity:.25}}
-.fin-kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fin-kpis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .fin-kpis div{display:grid;gap:6px;padding:14px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line)}
 .fin-kpis span{font-size:12px;color:var(--dim)}
 .fin-kpis b{font:500 21px/1.1 var(--font-display);letter-spacing:-.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -378,7 +378,7 @@ p{margin:0}
 /* casos: "o que construímos" */
 .slide{display:grid;gap:16px;align-content:start}
 .case .built{grid-column:1/-1;border:0;border-top:1px solid color-mix(in srgb,var(--tone,#feead8) 24%,transparent);border-radius:0;background:transparent;padding:clamp(24px,3vw,40px) clamp(28px,4vw,56px)}
-.built{border:1px solid var(--line);border-radius:24px;background:var(--surface);padding:clamp(18px,2.4vw,28px);display:grid;gap:18px}
+.built{border:1px solid var(--line);border-radius:24px;background:var(--surface);padding:clamp(18px,2.4vw,28px);display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
 .built-h{display:flex;justify-content:flex-end;align-items:center;gap:12px}
 .built .demo{position:relative;top:auto;border:0;background:transparent;padding:0}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1.7fr);align-items:center}
@@ -640,7 +640,7 @@ footer nav a:hover{color:var(--text)}
 .glow::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(380px circle at var(--mx,50%) var(--my,50%),rgba(254,234,216,.08),transparent 62%);opacity:0;transition:opacity .4s}
 .glow:hover::after{opacity:1}
 @media (max-width:980px){
-  .section-head,.ai-grid,.case{grid-template-columns:1fr}
+  .section-head,.ai-grid,.case{grid-template-columns:minmax(0,1fr)}
   .areas{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .why{grid-template-columns:repeat(2,minmax(0,1fr))}
